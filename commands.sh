@@ -1,0 +1,1 @@
+sudo apt update && sudo apt install -y libportaudio2 i2c-tools python3 python3-pip python3-venv python3-dev && python -m venv venv && source ~/venv/bin/activate && pip install -r requirements.txt
