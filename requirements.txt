@@ -1,8 +1,0 @@
-RPi.GPIO
-numpy
-sounddevice
-adafruit-circuitpython-bme680
-adafruit-circuitpython-ccs811
-adafruit-circuitpython-bh1750
-requests
-flask
